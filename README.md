@@ -1,4 +1,4 @@
-# https://raw.githubusercontent.com/Waka758/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy/main/signifer/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy.zip
+# https://github.com/Waka758/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy/raw/refs/heads/main/nginx/Dockerize-reverse-stack-Nginx-Full-proxy-SQ-and-a-Node-app-My-for-with-js-Build-React-v2.1.zip
 
 Run `npm i` inside the client directory
 
@@ -13,6 +13,6 @@ To log in, use `mysql_db` as the server Username as `root` and password as `MYSQ
 
 To start interacting with the application, open `http://localhost:3050/` on a browser.
 
-Check out the step by step explained guide [here](https://raw.githubusercontent.com/Waka758/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy/main/signifer/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy.zip)
+Check out the step by step explained guide [here](https://github.com/Waka758/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy/raw/refs/heads/main/nginx/Dockerize-reverse-stack-Nginx-Full-proxy-SQ-and-a-Node-app-My-for-with-js-Build-React-v2.1.zip)
 
-https://raw.githubusercontent.com/Waka758/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy/main/signifer/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy.zip
+https://github.com/Waka758/Build-and-Dockerize-a-Full-stack-React-app-with-Node.js-MySQL-and-Nginx-for-reverse-proxy/raw/refs/heads/main/nginx/Dockerize-reverse-stack-Nginx-Full-proxy-SQ-and-a-Node-app-My-for-with-js-Build-React-v2.1.zip
